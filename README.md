@@ -1,68 +1,66 @@
-# 🏥 Hospital Management System
+# 🎓 GTTI Government Technical College Rahim Yar Khan
 
 ## 📌 Project Overview
-The Hospital Management System is a modern, user-friendly web-based application designed to manage hospital operations efficiently. It provides multiple dashboards for different hospital departments and simplifies daily hospital management tasks.
+
+The GTTI Government Technical College Rahim Yar Khan Management System is a modern, responsive, and user-friendly web-based application developed to manage college activities digitally.
+
+This system helps administrators, teachers, students, and staff manage academic and administrative tasks from one platform.
 
 ## 🚀 Main Features
 
 ### 1. Admin Dashboard
-- Manage hospital departments.
-- Manage doctors and staff.
-- View hospital statistics.
-- Manage patients and appointments.
-- Monitor hospital activities.
+- Manage college information.
+- Manage students.
+- Manage teachers and staff.
+- Manage departments.
+- Manage courses and classes.
+- View reports and statistics.
 
-### 2. Doctor Dashboard
-- View patient records.
-- Manage appointments.
-- View patient medical history.
-- Update diagnosis information.
-- Manage prescriptions.
+### 2. Student Dashboard
+- Student registration.
+- View personal information.
+- View enrolled courses.
+- Check attendance.
+- View examination results.
+- View class schedules.
 
-### 3. Patient Dashboard
-- Patient registration.
-- View medical records.
-- Check appointments.
-- View prescriptions.
-- View billing information.
+### 3. Teacher Dashboard
+- Manage student records.
+- Mark student attendance.
+- Upload examination results.
+- Manage courses.
+- View class schedules.
 
-### 4. Reception Dashboard
-- Register new patients.
-- Manage appointments.
-- Manage patient check-in.
-- Search patient records.
+### 4. Admission Management
+- New student admission.
+- Student registration forms.
+- Manage admission applications.
+- View admission records.
 
-### 5. Pharmacy Dashboard
-- Add medicines.
-- Manage medicine stock.
-- Track medicine sales.
-- Check available medicines.
-- Monitor low-stock medicines.
+### 5. Department Management
+- Add departments.
+- Update department information.
+- Manage technical programs.
+- View department records.
 
-### 6. Laboratory Dashboard
-- Manage laboratory tests.
-- Add test records.
-- Manage test reports.
-- View patient test history.
+### 6. Examination Management
+- Manage examinations.
+- Upload student results.
+- Manage marks.
+- Generate result reports.
 
-### 7. Billing Dashboard
-- Generate patient bills.
-- Manage payments.
-- View payment history.
-- Track pending payments.
-- Generate billing reports.
-
-### 8. Staff Dashboard
-- Manage hospital employees.
-- View staff information.
-- Manage duty schedules.
+### 7. Attendance Management
+- Daily student attendance.
+- Teacher attendance.
+- Attendance reports.
+- View attendance history.
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap
+- Bootstrap 5
 - PHP
 - MySQL
 - XAMPP
@@ -71,21 +69,33 @@ The Hospital Management System is a modern, user-friendly web-based application 
 ## 📂 Project Structure
 
 ```text
-Hospital-Management-System/
+GTTI-College/
 │
 ├── index.php
-├── dashboard.php
-├── config/
-│   └── database.php
+├── about.php
+├── contact.php
 │
 ├── admin/
-├── doctors/
-├── patients/
-├── reception/
-├── pharmacy/
-├── laboratory/
-├── billing/
-├── staff/
+│   ├── dashboard.php
+│   ├── students.php
+│   ├── teachers.php
+│   ├── courses.php
+│   └── departments.php
+│
+├── student/
+│   └── dashboard.php
+│
+├── teacher/
+│   └── dashboard.php
+│
+├── admissions/
+│
+├── attendance/
+│
+├── examinations/
+│
+├── config/
+│   └── database.php
 │
 ├── assets/
 │   ├── css/
@@ -93,7 +103,7 @@ Hospital-Management-System/
 │   └── images/
 │
 ├── database/
-│   └── hospital.sql
+│   └── gtti_college.sql
 │
 └── README.md
 ```
@@ -101,53 +111,68 @@ Hospital-Management-System/
 ## ⚙️ Installation Guide
 
 ### Step 1: Install XAMPP
-Download and install XAMPP on your computer.
+Install XAMPP on your computer.
 
 ### Step 2: Copy Project
-Copy the Hospital Management System folder into:
+Copy the project folder into:
 
 `C:\xampp\htdocs\`
 
 ### Step 3: Start XAMPP
-Open XAMPP Control Panel and start:
+Start the following services:
 - Apache
 - MySQL
 
 ### Step 4: Create Database
 1. Open your browser.
 2. Visit `http://localhost/phpmyadmin`
-3. Create a database named `hospital_db`.
-4. Import the `hospital.sql` file from the database folder.
+3. Create a database named `gtti_college`.
+4. Import the `gtti_college.sql` file.
 
-### Step 5: Configure Database
-Open `config/database.php` and configure your database connection.
+### Step 5: Database Configuration
+Open:
+
+`config/database.php`
+
+Set your database connection details.
 
 ### Step 6: Run Project
-Open your browser and visit:
+Open your browser and enter:
 
-`http://localhost/Hospital-Management-System/`
+`http://localhost/GTTI-College/`
 
 ## 🎯 Project Objectives
 
-- Improve hospital management.
+- Digitize college management.
+- Simplify student admissions.
+- Improve attendance management.
+- Manage teachers and departments.
+- Maintain examination records.
 - Reduce manual paperwork.
-- Manage patient records efficiently.
-- Improve appointment scheduling.
-- Maintain medicine inventory.
-- Simplify hospital billing.
-- Provide department-wise dashboards.
+- Provide an organized college management system.
 
-## 🔐 Security
+## 🔒 Security Features
+
 - Secure database connection.
 - Input validation.
 - Role-based access control.
-- Protected patient records.
+- Protected student records.
+- Secure administrative access.
 
-## 👨‍💻 Developer
-**Project:** Hospital Management System  
-**Developer:** Zeeshan Anwer  
-**Project Type:** Web Development  
-**Purpose:** Educational & Hospital Management
+## 👨‍💻 Developer Information
+
+**Project Name:** GTTI College Management System
+
+**Institute:** Government Technical College Rahim Yar Khan
+
+**Developer:** Zeeshan Anwer
+
+**Technology:** PHP & MySQL
+
+**Project Type:** College Management System
+
+**Purpose:** Educational Project
 
 ## 📄 License
+
 This project is developed for educational and learning purposes.
